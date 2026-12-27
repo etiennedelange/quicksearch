@@ -2,7 +2,7 @@
   "name": "quicksearch",
   "private": true,
   "version": "0.1.0",
-  "packageManager": "pnpm@12.6.0",
+  "packageManager": "pnpm@12.31.0",
   "scripts": {
     "tauri": "tauri",
     "release": "bash scripts/release.sh",
@@ -11,6 +11,6 @@
   "devDependencies": {
     "@tauri-apps/cli": "^2.12.3",
     "playwright": "^1.64.1",
-    "wrangler": "^4.151.3"
+    "wrangler": "^4.177.0"
   }
 }
