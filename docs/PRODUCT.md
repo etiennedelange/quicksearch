@@ -1,3 +1,10 @@
+---
+type: Product Brief
+title: Product
+description: Who QuickSearch is for, what it must keep doing, its technical constraints and design principles.
+tags: [product, design]
+---
+
 # Product
 
 <!-- impeccable:product-schema 1 -->

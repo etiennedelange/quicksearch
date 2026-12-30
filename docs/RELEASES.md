@@ -1,3 +1,10 @@
+---
+type: Release Log
+title: Release History
+description: Published QuickSearch versions, each with its date and a one-line summary.
+tags: [releases]
+---
+
 # Release History
 
 Tracks published releases of QuickSearch
