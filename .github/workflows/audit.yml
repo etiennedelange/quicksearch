@@ -35,8 +35,8 @@ jobs:
         with:
           persist-credentials: false
       # Reads the version from packageManager in package.json.
-      - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -55,7 +55,7 @@ jobs:
         with:
           persist-credentials: false
       # Prebuilt binary; `cargo install cargo-audit` compiles for minutes.
-      - uses: taiki-e/install-action@4cef1412cce204788f482e778a0b9187f9626a29 # v2.87.21
+      - uses: taiki-e/install-action@17db32337b3715288dea8304bf85edea507ed2df # v2.91.4
         with:
           tool: cargo-audit
       # Must run from src-tauri: cargo-audit reads .cargo/audit.toml relative to the working
