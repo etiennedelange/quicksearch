@@ -643,7 +643,7 @@ impl FileCache {
                 ));
                 return;
             }
-            if status.map_or(true, |status| !matches!(status.code(), Some(0) | Some(1))) {
+            if status.is_none_or(|status| !matches!(status.code(), Some(0) | Some(1))) {
                 let detail = if stderr_text.is_empty() {
                     "no diagnostic output"
                 } else {
@@ -979,7 +979,7 @@ impl FileCache {
             published
                 .iter()
                 .find(|(path, _)| path.as_ref() == new_path.as_ref())
-                .map_or(true, |(_, old_name)| old_name.as_ref() != new_name.as_ref())
+                .is_none_or(|(_, old_name)| old_name.as_ref() != new_name.as_ref())
         });
         if !removal_changes_live && !upsert_changes_live {
             if refresh_tracking {
@@ -1333,7 +1333,7 @@ fn enumerate_subtree(
     if let Some(error) = read_error {
         return Err(format!("could not read output: {error}"));
     }
-    if status.map_or(true, |status| !matches!(status.code(), Some(0) | Some(1))) {
+    if status.is_none_or(|status| !matches!(status.code(), Some(0) | Some(1))) {
         return Err(if stderr_text.is_empty() {
             "ripgrep returned an unsuccessful status".into()
         } else {
