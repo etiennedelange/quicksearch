@@ -11,3 +11,7 @@ trustPolicy: no-downgrade
 allowBuilds:
   esbuild: true
   workerd: true
+
+overrides:
+  # Cloudflare's tools pin 8.23.1, which has known vulnerabilities. Drop this once they move on.
+  ws@8.23.1: 8.23.4
