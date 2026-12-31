@@ -13,4 +13,8 @@ ignore = [
     # Tauri's GTK 0.18 stack (Linux only; not in the Windows build).
     "RUSTSEC-2024-0370", # proc-macro-error 1.0.4: unmaintained
     "RUSTSEC-2024-0429", # glib 0.18.5: unsound VariantStrIter iterator impls
+
+    # chrono: unmaintained. Only in Cargo.lock as serde_with's optional dependency (via
+    # tauri-utils); the feature is off, so it isn't compiled (`cargo tree -i chrono` is empty).
+    "RUSTSEC-2026-0543",
 ]
