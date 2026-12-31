@@ -6,7 +6,7 @@ authors = ["Etienne de Lange"]
 license = "MIT"
 repository = "https://github.com/etiennedelange/quicksearch"
 edition = "2021"
-rust-version = "1.80"
+rust-version = "1.89"
 publish = false
 
 [build-dependencies]
@@ -20,7 +20,7 @@ serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["preserve_order"] }
 regex = "1"
 base64 = "0.23"
-rusqlite = { version = "0.40", features = ["bundled"] }
+rusqlite = { version = "0.41", features = ["bundled"] }
 notify = "8"
 
 [target.'cfg(windows)'.dependencies]
